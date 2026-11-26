@@ -14,57 +14,15 @@
 
 **Compare 12+ email alias services by features, pricing, and privacy**
 
-[Quick Start](#provider-selector)&nbsp; • &nbsp;[Comparisons](#provider-comparisons)&nbsp; • &nbsp;[Privacy & Security](#privacy-and-security-analysis)&nbsp; • &nbsp;[Best Practices](#best-practices)&nbsp; • &nbsp;[FAQ](#frequently-asked-questions)
+[Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
 
 </div>
 
 ---
 
-## Table of Contents
-
-<details>
-<summary>Click to expand full table of contents</summary>
-
-### Getting Started
-- [What is Email Aliasing?](#what-is-email-aliasing)
-- [Key Benefits](#key-benefits)
-- [How it Works](#how-email-aliasing-works)
-- [Types of Email Aliasing](#types-of-email-aliasing)
-- [Provider Selector](#provider-selector)
-- [Top Recommendations](#top-recommendations)
-
-### Provider Comparisons
-- [Quick Reference Table](#quick-reference-table)
-- [Free Plans Comparison](#free-plans-detailed-comparison)
-- [Paid Plans Comparison](#paid-plans-detailed-comparison)
-- [Addy.io vs SimpleLogin](#addyio-vs-simplelogin)
-
-### Privacy & Security
-- [Data Collection & Retention](#data-collection-and-retention)
-- [Legal & Compliance](#legal-and-compliance)
-- [Cancellation & Downgrade Policies](#cancellation--downgrade-behavior)
-
-### Best Practices
-- [Alias Naming Conventions](#alias-naming-conventions)
-- [Organization Strategies](#organization-strategies)
-- [Common Mistakes to Avoid](#common-mistakes-to-avoid)
-
-### Reference & Help
-- [Feature Glossary](#feature-glossary)
-- [Troubleshooting Guide](#troubleshooting-guide)
-- [FAQ](#frequently-asked-questions)
-- [Additional Resources](#additional-resources)
-- [Contributing](#contributing)
-
-</details>
-
----
-
-<br>
-
 ## What is Email Aliasing?
 
-Email aliasing lets you create alternate addresses that forward to your real inbox - so you can use unique addresses per service without exposing your primary email.
+Email aliasing gives you alternate addresses that forward to your real inbox. Give a different address to each service, then disable one if it leaks or gets spammed.
 
 **Example:**
 - Real inbox: `john.doe@gmail.com`
@@ -93,44 +51,34 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 
 ## Types of Email Aliasing
 
-#### Built-in (Free, Limited)
-- Gmail `+` addressing (`you+tag@gmail.com`)
-- Outlook additional aliases
-- **Pros:** Zero setup, free
-- **Cons:** Easily stripped/guessed, no lifecycle management
+- **Built in:** Gmail `+` tags and Outlook aliases. Free and instant, but easy to guess and cannot be disabled one by one.
+- **Dedicated services:** Addy.io, SimpleLogin, Forward Email and others. Per alias control, custom domains, replies, rules and APIs.
 
-#### Dedicated Services (Recommended)
-- Full alias management, custom domains, reply support, encryption, rules, APIs, dashboards
-- Examples: Addy.io, SimpleLogin, Forward Email, DuckDuckGo Email
+[Privacy Guides](https://privacyguides.org/en/email-aliasing) recommends Addy.io and SimpleLogin as dedicated aliasing services.
 
 ---
 
 ## Provider Selector
 
-| Your Need | Best Choice | Price | Why |
-|-----------|-------------|------:|-----|
-| **Just starting** | DuckDuckGo Email Protection | Free | Zero setup, tracker removal, unlimited aliases |
-| **Budget conscious** | Addy.io Lite | $1/mo | Best feature-to-price ratio |
-| **Maximum privacy** | SimpleLogin (by Proton) | $4/mo | Swiss jurisdiction, PGP, WebAuthn, mature apps |
-| **Apple ecosystem** | Hide My Email (iCloud+) | from $0.99/mo | System-level iOS/macOS integration |
-| **Developers / self-hosting** | Forward Email | from $3/mo | 100% open-source, unlimited domains |
-| **All-in-one privacy** | Ivy (IronVest) | $3.25/mo | AI copilot, email + phone + card masking + password manager |
-| **Full email hosting + aliases** | StartMail | $4.99/mo | PGP, custom domains, full IMAP mailbox |
+| Your need | Pick | Why |
+|---|---|---|
+| Fastest free start | DuckDuckGo Email | Unlimited `@duck.com` aliases, tracker removal, no setup |
+| Best value | Addy.io Lite | $1/mo, replies and one custom domain |
+| Strongest privacy | SimpleLogin | Swiss based, Proton backed, PGP and WebAuthn |
+| Apple devices | Hide My Email | Built into iCloud+ on iOS and macOS |
+| Self hosting | Forward Email | Open source, unlimited domains |
+| All in one privacy | Ivy | Email, phone and card masking plus password manager |
 
 > [!NOTE]
-> Prices are starting paid tiers. Many providers offer free plans. Regional pricing may vary.
-
-[(↑ Back to top)](#table-of-contents)
+> Prices are starting paid tiers. Many services have free plans. Check the provider site before you decide.
 
 ---
 
 ## Top Recommendations
 
-| Best for Beginners | Best Value | Most Secure |
-|--------------------|------------|-------------|
-| **[DuckDuckGo Email](https://duckduckgo.com/email)**<br><br>**Price:** Free<br>**Aliases:** Unlimited `@duck.com`<br>**Setup:** Zero config<br><br>✅ Easy onboarding<br>✅ Tracker removal<br>✅ Reply support<br><br>⚠️ `@duck.com` domain only<br>⚠️ No custom domains | **[Addy.io](https://addy.io)**<br><br>**Price:** $1/mo (Lite)<br>**Aliases:** Unlimited<br>**Domains:** 1 custom<br><br>✅ GPG/OpenPGP encryption<br>✅ API + webhooks<br>✅ Rules engine<br><br>⚠️ Solo developer<br>⚠️ 50 shared-domain alias limit on Lite | **[SimpleLogin](https://simplelogin.io)**<br><br>**Price:** $4/mo (includes Proton Pass Plus)<br>**Aliases:** Unlimited<br>**Jurisdiction:** Switzerland<br><br>✅ PGP + WebAuthn/TOTP<br>✅ Proton-backed infrastructure<br>✅ Mature apps & browser extensions<br><br>⚠️ Higher cost vs. Addy.io<br>⚠️ 10-alias limit on free plan |
-
-[(↑ Back to top)](#table-of-contents)
+- **DuckDuckGo Email.** Free, unlimited `@duck.com` aliases with tracker removal. Only `@duck.com`, no custom domain.
+- **Addy.io.** From $1/mo, unlimited standard aliases, replies and a custom domain. Smaller team than Proton.
+- **SimpleLogin.** From $4/mo, unlimited aliases, PGP and Proton Pass premium included. Free plan stops at 10 aliases.
 
 ---
 
@@ -138,88 +86,80 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 
 ## Quick Reference Table
 
-| Provider | Jurisdiction | Free Tier | Starting Price | Reply Support | Open Source | Notable |
-|----------|:------------:|:---------:|---------------:|:-------------:|:-----------:|---------|
-| [Addy.io](https://addy.io) | Netherlands 🇳🇱 | ✅ | $1/mo | Paid only | ✅ | GPG, API, webhooks |
-| [SimpleLogin](https://simplelogin.io) | Switzerland 🇨🇭 | ✅ (10 aliases + Pass Free) | $4/mo | ✅ | ✅ | Proton-owned, Pass Plus bundled on Premium |
-| [Forward Email](https://forwardemail.net) | USA 🇺🇸 | ✅ (own domain) | $3/mo | Paid only | ✅ | AES-256 at rest, 10GB storage |
-| [DuckDuckGo Email](https://duckduckgo.com/email) | USA 🇺🇸 | ✅ (unlimited) | Free only | ✅ | Partial | Tracker removal |
-| [Firefox Relay](https://relay.firefox.com) | USA 🇺🇸 | ✅ (50 masks) | $0.99/mo | Premium | Partial | Phone masking on Premium |
-| [AdGuard Mail](https://adguard.com/adguard-temp-mail) | Cyprus 🇨🇾 | ✅ (limited) | $2.99/mo | Premium | Partial | Temporary aliases |
-| [33Mail](https://33mail.com) | UK 🇬🇧 | ✅ | $1/mo | Premium | ❌ | Simple, long-standing service |
-| [Ivy by IronVest](https://getivy.ai) | USA 🇺🇸 | ❌ | $3.25/mo ($39/yr) | ✅ | ❌ | AI copilot, email + phone + card masking |
-| [Cloaked](https://www.cloaked.com) | USA 🇺🇸 | ❌ | $9.99/mo | ✅ | ❌ | Email + phone + password manager + data removal |
-| [StartMail](https://www.startmail.com) | Netherlands 🇳🇱 | ❌ | $4.99/mo | ✅ | ❌ | Full IMAP mailbox, PGP, custom domains |
-| [Erine.email](https://erine.email) | France 🇫🇷 | ✅ | Free | ✅ | ✅ | EU-hosted, open-source |
-| [Apple Hide My Email](https://support.apple.com/en-us/HT210425) | USA 🇺🇸 | Requires iCloud+ | from $0.99/mo | ✅ | ❌ | Deep Apple ecosystem integration |
+| Provider | Based in | Free tier | Paid from | Reply | Open source |
+|---|---|---|---|---|---|
+| [Addy.io](https://addy.io) | Netherlands | Unlimited standard, 10 shared | $1/mo | Paid | Yes |
+| [SimpleLogin](https://simplelogin.io) | Switzerland | 10 aliases | $4/mo | Free | Yes |
+| [Forward Email](https://forwardemail.net) | USA | Your domain, forwarding only | $3/mo | Paid | Yes |
+| [DuckDuckGo Email](https://duckduckgo.com/email) | USA | Unlimited `@duck.com` | Free only | Free | Partial |
+| [Firefox Relay](https://relay.firefox.com) | USA | 50 masks | Waitlist | Paid | Partial |
+| [AdGuard Mail](https://app.adguard-mail.com) | Cyprus | Limited | $2.99/mo | Paid | Partial |
+| [33Mail](https://33mail.com) | UK | Unlimited | $1/mo | Paid | No |
+| [Ivy](https://getivy.ai) | USA | 5 masks | $8.25/mo | Yes | No |
+| [Cloaked](https://www.cloaked.com) | USA | No | $9.99/mo | Yes | No |
+| [StartMail](https://www.startmail.com) | Netherlands | 7 day trial | from $2.50/mo | Yes | No |
+| [Erine.email](https://erine.email) | France | Unlimited | Free | Yes | Yes |
+| [Apple Hide My Email](https://support.apple.com/en-us/102548) | USA | iCloud+ required | from $0.99/mo | Yes | No |
 
-> [!WARNING]
-> **⚰️ Skiff (mymask.id)** - Acquired by Notion in 2024 and fully shut down. Listed here as a cautionary example of provider risk. Always have a backup plan.
-
-[(↑ Back to top)](#table-of-contents)
+> [!IMPORTANT]
+> **Skiff** was acquired by Notion in 2024 and shut down. Provider risk is real, so keep a backup plan.
 
 ---
 
 ## Free Plans Detailed Comparison
 
-| Provider | Free Aliases | Reply Support | Custom Domains | Standout Features | Best For |
-|----------|:------------:|:-------------:|:--------------:|-------------------|----------|
-| Addy.io | Unlimited (subdomain) + 10 shared-domain | ❌ | ❌ | GPG, API on paid | Power users trialing |
-| SimpleLogin | 10 (+ Proton Pass Free) | ✅ | ❌ | PGP, mobile apps, browser extensions, Proton Pass Free included | Beginners |
-| DuckDuckGo | Unlimited `@duck.com` | ✅ | ❌ | Tracker removal, browser autofill | Quickest start |
-| Firefox Relay | 50 masks | ❌ | ❌ | Tracker removal, Firefox integration | Mozilla users |
-| AdGuard Mail | ~10 | ❌ | ❌ | Temporary alias option | Light/casual use |
-| 33Mail | Unlimited | ❌ | ❌ | Simple and reliable | Basic forwarding |
-| Erine.email | Unlimited | ✅ | ❌ | Open-source, EU-hosted | Privacy advocates |
-| Forward Email | Unlimited* | ❌ | ✅ (own domain req.) | 100% open-source, self-host option | Developers |
-| Apple Hide My Email | N/A (iCloud+ req.) | ✅ | Separate iCloud feature | Seamless iOS/macOS integration | Apple users |
+| Provider | Free aliases | Reply | Custom domain | Note |
+|---|---|---|---|---|
+| Addy.io | Unlimited standard + 10 shared | No | No | Replies start on Lite |
+| SimpleLogin | 10 | Yes | No | Proton Pass free included |
+| DuckDuckGo | Unlimited `@duck.com` | Yes | No | Tracker removal |
+| Firefox Relay | 50 masks | No | No | Premium is waitlist only |
+| Erine.email | Unlimited | Yes | No | Open source, EU hosted |
+| Forward Email | Unlimited on your domain | No | Yes | Forwarding only on free |
+| 33Mail | Unlimited | Paid | No | Simple forwarding |
+| AdGuard Mail | Limited | No | No | Temporary aliases |
 
 > [!NOTE]
-> *Forward Email free tier requires your own domain. Addy.io free tier limits shared-domain aliases (`@addy.io`) to 10; unlimited refers to personal subdomain aliases (`anything@username.addy.io`).
-
-[(↑ Back to top)](#table-of-contents)
+> Addy.io shared aliases are `@addy.io`. Unlimited standard aliases are `@username.addy.io`.
 
 ---
 
 ## Paid Plans Detailed Comparison
 
-| Provider & Plan | Price | Aliases | Reply | Domains | Key Features |
-|---|---:|:---:|:---:|:---:|---|
-| **Addy.io Lite** | $1/mo | Unlimited + 50 shared | ✅ | 1 | GPG/PGP, API, rules, 6 usernames |
-| **Addy.io Pro** | $3/mo (annual) / $4/mo | Unlimited | ✅ | 20 | Analytics, webhooks, bulk ops, 21 usernames |
-| **SimpleLogin Premium** | $4/mo ($36/yr) | Unlimited | ✅ | Unlimited | PGP, WebAuthn, Proton Pass Plus included |
-| **Forward Email Enhanced** | $3/mo | Unlimited | ✅ | Unlimited | AES-256 at rest, 10GB IMAP, webhooks, API |
-| **Forward Email Team** | $9/mo | Unlimited | ✅ | Unlimited | Shared team access, priority support |
-| **Firefox Relay Premium** | $0.99/mo | Unlimited masks | ✅ | 1 subdomain | Phone masking (US/CA), tracker removal |
-| **AdGuard Mail Premium** | $2.99/mo | ~1,000 | ✅ | 1 | Anonymous replies, premium domains |
-| **33Mail Premium** | $1/mo | Unlimited | ✅ (20/day) | 1 | Simple, long-standing |
-| **33Mail Pro** | $5/mo | Unlimited | ✅ (100/day) | 5 | Higher volume |
-| **Ivy Pro (IronVest)** | $3.25/mo ($39/yr) | 50 masks + 35 virtual cards | ✅ | ❌ | AI copilot, phone masking, virtual cards, password manager |
-| **Cloaked Individual** | $9.99/mo ($119.99/yr) | Unlimited | ✅ | ❌ | Email + phone alias + password manager + data removal |
-| **StartMail Personal** | $4.99/mo ($59.88/yr) | Unlimited | ✅ | ✅ | Full IMAP mailbox, PGP, custom domains, 20GB storage |
-| **Apple iCloud+ 50GB** | from $0.99/mo | Up to 1,000 | ✅ | ✅ (iCloud Mail) | System-level integration, no extra app needed |
+| Plan | Price | Aliases | Reply | Key limits |
+|---|---:|---|---|---|
+| Addy.io Lite | $1/mo yearly | Unlimited standard, 50 shared | 50/day | 1 domain, 100MB bandwidth |
+| Addy.io Pro | $3/mo yearly, $4 monthly | Unlimited | 200/day | 20 domains, unlimited bandwidth |
+| SimpleLogin Premium | $4/mo ($36/yr) | Unlimited | Yes | PGP, Proton Pass premium included |
+| Forward Email Enhanced | $3/mo | Unlimited | Yes | 10GB IMAP, API, unlimited domains |
+| Forward Email Team | $9/mo | Unlimited | Yes | Shared access, priority support |
+| Firefox Relay Premium | Waitlist | Unlimited | Yes | Masks, replies and phone masking |
+| 33Mail Premium | $1/mo | Unlimited | 20/day | 1 domain, 50MB bandwidth |
+| 33Mail Pro | $5/mo | Unlimited | 100/day | 5 domains, 500MB bandwidth |
+| Ivy Pro | $8.25/mo ($99/yr) | 500 masks | Yes | Phone masking, virtual cards |
+| Cloaked | $9.99/mo ($119.99/yr) | Unlimited | Yes | Identity data removal |
+| StartMail Personal | $2.50/mo first year | Unlimited | Yes | Renews $4.99/mo, 20GB, PGP |
+| Apple iCloud+ | from $0.99/mo | Up to 1,000 | Yes | Built into Apple Mail |
 
-> [!NOTE]
-> - "Unlimited" means no fixed hard cap but subject to fair-use/abuse limits.
-> - SimpleLogin Premium now **includes Proton Pass Plus** at no extra cost (as of Nov 2024).
-> - Firefox Relay phone masking is available in the US and Canada only.
-> - Regional pricing varies; always verify on the provider's official site.
-
-[(↑ Back to top)](#table-of-contents)
+> [!IMPORTANT]
+> Unlimited means no fixed cap, subject to fair use. Regional prices vary.
 
 ---
 
 ## Addy.io vs SimpleLogin
 
-| Criteria | Addy.io | SimpleLogin | Edge |
-|----------|---------|-------------|------|
-| **Beginner friendliness** | Moderate complexity | Simpler UI/onboarding | SimpleLogin |
-| **Power users** | Advanced rules, analytics, webhooks | Core features, solid API | Addy.io |
-| **Value** | $1/mo (Lite) for most features | $4/mo - but includes Proton Pass Plus | Addy.io (standalone); Tie (if using Pass) |
-| **Reliability** | Solo developer | Proton-backed enterprise infra | SimpleLogin |
-| **Privacy / Jurisdiction** | Netherlands (EU), GPG | Switzerland (EU+), PGP | Tie |
-| **2FA Support** | TOTP only | TOTP + WebAuthn (Yubikey) | SimpleLogin |
-| **Open Source** | ✅ Full | ✅ Full | Tie |
+| | Addy.io | SimpleLogin |
+|---|---|---|
+| Based in | Netherlands | Switzerland, Proton AG |
+| Free aliases | Unlimited standard, 10 shared | 10 |
+| Reply from alias | Paid plans | Free plan |
+| PGP encryption | Free plan | Paid plans |
+| Two factor | TOTP | TOTP and WebAuthn |
+| Security audit | Securitum, 2023 | Securitum, 2022 |
+| Best for | Power users, lower price | Beginners, Proton users |
+
+Both are open source and can be self hosted.
+
 
 <br>
 <details>
@@ -228,13 +168,13 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 ### Company Structure
 
 **Addy.io - Independent**
-- ✅ Fast updates, direct communication, lower costs, innovative
-- ⚠️ Single point of failure, no formal succession plan
+- Fast updates, direct communication, lower costs, innovative
+- Single point of failure, no formal succession plan
 
 **SimpleLogin - Proton-backed**
-- ✅ Team redundancy, financial stability, 24/7 infrastructure
-- ✅ Proton acquisition (2022) eliminated "shutdown risk" concern
-- ⚠️ Higher cost, slower feature iteration
+- Team redundancy, financial stability, 24/7 infrastructure
+- Proton acquisition (2022) eliminated "shutdown risk" concern
+- Higher cost, slower feature iteration
 
 ### Core Feature Comparison
 
@@ -260,8 +200,6 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 
 </details><br>
 
-[(↑ Back to top)](#table-of-contents)
-
 ---
 
 # Privacy and Security Analysis
@@ -269,73 +207,55 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 ## Data Collection and Retention
 
 > [!IMPORTANT]
-> Always read the provider's current privacy policy. Practices can and do change.
+> Always read the provider's current privacy policy. Practices change.
 
-| Provider | Email Content Storage | IP Logging | Analytics | Notes |
-|---|---|---|---|---|
-| Addy.io | Queue only; not persisted after delivery | Short-term, abuse/fraud only | Self-hosted (privacy-respecting) | Recipients encrypted at rest |
-| SimpleLogin | Queue only; limited logs | Short-term, abuse/fraud only | Plausible (privacy-focused) | Billing via processor |
-| Forward Email | Queue/delivery only; self-host option | Configurable / self-host | None by default | Minimal: domain configs + DNS only |
-| DuckDuckGo Email | Strips trackers; minimal logs | Minimization approach | Anonymous/aggregate | Email address only stored |
-| Firefox Relay | Delivery only; deleted after forward | Mozilla policies | Mozilla telemetry (opt-out) | Mozilla account data |
-| AdGuard Mail | Delivery only | Anti-abuse logs | Internal | Email and account data |
-| 33Mail | Delivery only | Standard logs | Unknown | Basic account info |
-| Ivy (IronVest) | Delivery only; zero-knowledge architecture | Standard logs | Basic | Account and payment data |
-| Cloaked | Delivery only; E2E encrypted | Standard logs | Basic | Comprehensive identity data |
-| StartMail | Full IMAP mailbox (by design) | Standard logs | Internal | PGP available; full email provider |
-| Apple Hide My Email | Delivery only | Apple policy | Apple analytics | Full iCloud account data |
+| Provider | Message content | IP logs | Note |
+|---|---|---|---|
+| Addy.io | In queue until delivery | Short term, abuse only | Recipients encrypted at rest |
+| SimpleLogin | In queue until delivery | Short term, abuse only | Privacy focused analytics |
+| Forward Email | In queue until delivery | Configurable | Self host option |
+| DuckDuckGo | Strips trackers | Minimized | Stores the address only |
+| Firefox Relay | Deleted after forwarding | Mozilla policy | Mozilla account data |
+| AdGuard Mail | Deleted after forwarding | Anti abuse | Account data |
+| 33Mail | Deleted after forwarding | Standard logs | Account info |
+| Erine.email | Deleted after forwarding | Not published | Open source |
+| Ivy | Deleted after forwarding | Standard logs | Account and payment data |
+| Cloaked | Deleted after forwarding | Standard logs | Identity data |
+| StartMail | Stored, full mailbox | Standard logs | PGP available |
+| Apple Hide My Email | Deleted after forwarding | Apple policy | iCloud account data |
 
 > [!TIP]
-> For true content privacy, use end-to-end encryption (PGP/GPG) with your contacts. Aliasing alone does **not** hide email content from providers.
-
-[(↑ Back to top)](#table-of-contents)
+> Aliasing hides your address, not your message content. Use PGP with contacts who need content privacy.
 
 ---
 
-## Cancellation / Downgrade Behavior
+## Legal and Compliance
 
-| Provider | Keeps Working | Disabled | Deleted | Risk |
-|---|---|---|---|---|
-| SimpleLogin | All existing aliases (receive + reply within free limits) | New alias creation beyond 10 | Nothing permanent | **Minimal** - aliases stay active forever |
-| Forward Email | Existing forwarding | Premium SMTP/API, priority support | Some premium configs | **Low** |
-| AdGuard Mail | Free features and base quota | Premium domains/features | Premium-only aliases | **Low** |
-| 33Mail | Basic forwarding | Custom domains, higher reply limits | Custom domain configs | **Moderate** |
-| Firefox Relay | First 50 masks | Extra masks | Masks beyond free limit | **Moderate** |
-| Addy.io | Subdomain aliases; 1 recipient; basic forwarding | Multiple recipients, custom/shared domains, replies | Extra recipient configs, premium-domain aliases | **Moderate** |
-| Cloaked | None (no free tier) | All features | Aliases deleted on cancellation | **High** - no free fallback |
-| StartMail | None (no free tier) | Full mailbox | All data on cancellation | **High** - export before cancelling |
-
-> [!TIP]
-> **Best practice:** Export your alias → service mapping before upgrading *and* before any downgrade. Use a password manager to track which alias belongs to which account.
-
-[(↑ Back to top)](#table-of-contents)
+| Provider | Jurisdiction | Government requests |
+|---|---|---|
+| SimpleLogin | Switzerland | Swiss or EU legal process |
+| Addy.io, StartMail | Netherlands | EU legal process |
+| Erine.email | France | EU legal process |
+| AdGuard Mail | Cyprus | EU legal process |
+| 33Mail | UK | UK legal process |
+| Forward Email, DuckDuckGo, Firefox Relay, Ivy, Cloaked, Apple | USA | US law, several publish transparency reports |
 
 ---
 
-# Legal and Compliance
+## Cancellation and Downgrade Policies
 
-| Provider | Jurisdiction | GDPR | Govt Requests |
-|----------|:------------:|:----:|---------------|
-| SimpleLogin | Switzerland 🇨🇭 (Proton AG) | ✅ | Requires Swiss/EU legal process |
-| Addy.io | Netherlands 🇳🇱 (EU) | ✅ | EU legal process required |
-| StartMail | Netherlands 🇳🇱 (EU) | ✅ | EU legal process required |
-| Erine.email | France 🇫🇷 (EU) | ✅ | EU legal process required |
-| AdGuard Mail | Cyprus 🇨🇾 (EU) | ✅ | EU legal process required |
-| 33Mail | United Kingdom 🇬🇧 | ✅ (UK GDPR) | UK legal process |
-| Forward Email | United States 🇺🇸 | ✅ (applicable) | US law; self-host option available |
-| DuckDuckGo Email | United States 🇺🇸 | ✅ (applicable) | US law; transparency reports |
-| Firefox Relay | United States 🇺🇸 | ✅ (applicable) | US law; Mozilla transparency reports |
-| Ivy (IronVest) | United States 🇺🇸 | ✅ (applicable) | US law |
-| Cloaked | United States 🇺🇸 | ✅ (applicable) | US law |
-| Apple Hide My Email | United States 🇺🇸 | ✅ (applicable) | US law; well-documented process |
+| Provider | What happens | Risk |
+|---|---|---|
+| SimpleLogin | Existing aliases keep sending and receiving, new ones stop past 10 | Low |
+| Forward Email | Existing forwarding stays, premium features stop | Low |
+| Addy.io | Reverts to free, custom domains and replies turn off | Medium |
+| Firefox Relay | First 50 masks stay | Medium |
+| 33Mail | Basic forwarding stays | Medium |
+| Cloaked | Aliases deleted | High |
+| StartMail | Mailbox closes, export first | High |
 
-> [!TIP]
-> **Practical picks by privacy level:**
-> - 🔒 **Maximum:** Switzerland - SimpleLogin/Proton
-> - 🔐 **Strong:** EU - Addy.io, StartMail, Erine.email
-> - ✅ **Acceptable with trade-offs:** US - DuckDuckGo, Forward Email, Apple
-
-[(↑ Back to top)](#table-of-contents)
+> [!IMPORTANT]
+> Export your alias to service map before any upgrade, downgrade or cancellation.
 
 ---
 
@@ -391,75 +311,51 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | No backup plan | Switching all accounts immediately | Keep original active; export aliases first |
 | Banking/2FA first | Migrating critical accounts early | Start low-risk, then banking/2FA last |
 
-[(↑ Back to top)](#table-of-contents)
-
 ---
 
 # Reference and Support
 
 ## Feature Glossary
 
-**Core:**
-- **Alias** - Forwarding address that hides your real inbox
-- **Catch-All** - Forwards all mail sent to any address on your domain
-- **Reply Support** - Ability to send *from* your alias
-- **Custom Domain** - Use your own domain for aliases
-
-**Advanced:**
-- **Directory/Subdomain** - Create aliases on-the-fly via patterns (e.g. `anything@user.addy.io`)
-- **Rules Engine** - Auto-actions based on sender, subject, content
-- **Webhook Support** - Real-time HTTP callbacks to your apps
-- **Bandwidth Limiting** - Cap data transfer per alias
-
-**Security:**
-- **GPG/PGP** - End-to-end encryption standard
-- **2FA / WebAuthn** - Multi-factor and hardware key login
-- **Zero-Knowledge** - Provider cannot read your data
-
-[(↑ Back to top)](#table-of-contents)
+- **Alias:** forwarding address that hides your real inbox
+- **Catch all:** receives any address on your domain
+- **Reply support:** sending from the alias
+- **Custom domain:** using your own domain for aliases
+- **Rules engine:** automatic actions by sender, subject or content
+- **Webhook:** HTTP callback to another app
+- **PGP:** end to end message encryption
+- **WebAuthn:** hardware key login
+- **Zero knowledge:** the provider cannot read your data
 
 ---
 
 ## Troubleshooting Guide
 
 <details>
-<summary><strong>Emails not forwarding</strong></summary>
+<summary>Emails are not forwarding</summary>
 
-1. Check spam/junk folder and mark safe
-2. Send a direct test to the alias
-3. Custom domain: wait 24–48h for DNS propagation
-4. Check email client filters/rules
+Check spam first, send a direct test, allow 24 to 48 hours for DNS changes, then review your mail filters.
 
 </details>
 
 <details>
-<summary><strong>Can't reply from alias</strong></summary>
+<summary>Cannot reply from an alias</summary>
 
-1. Confirm your plan includes reply support
-2. Configure SMTP settings per provider docs
-3. Verify Reply-To headers in provider dashboard
+Confirm your plan includes replies, set SMTP in the provider dashboard, then check the Reply To header.
 
 </details>
 
 <details>
-<summary><strong>Slow or delayed delivery</strong></summary>
+<summary>Delivery is slow</summary>
 
-| Scenario | Expected Time |
-|----------|--------------|
-| Normal | 5–30 seconds |
-| Peak hours | 2–5 minutes |
-| International | Up to 10 minutes |
-
-Check the provider's status page for active incidents.
+Delivery is usually quick. Allow more time for international mail, then check the provider status page.
 
 </details>
 
 <details>
-<summary><strong>Alias sending limits hit</strong></summary>
+<summary>Sending limits reached</summary>
 
-- Addy.io: bandwidth resets monthly; upgrade plan or wait for reset
-- SimpleLogin: no per-alias send limits on Premium; check fair-use policy
-- Firefox Relay: email size capped at 10MB; attachment types may be blocked
+Addy.io resets bandwidth monthly. SimpleLogin has no per alias send limit on Premium. Firefox Relay caps email size at 10MB.
 
 </details>
 
@@ -468,76 +364,65 @@ Check the provider's status page for active incidents.
 ## Frequently Asked Questions
 
 <details>
-<summary><strong>Will recipients know it's an alias?</strong></summary>
+<summary>Will recipients know it is an alias?</summary>
 
-No. Recipients see the alias as the sender address. Your real email is never exposed unless you disclose it.
-
-</details>
-
-<details>
-<summary><strong>Can I reply from my alias?</strong></summary>
-
-Yes, on most paid plans. Free tier support varies:
-- **DuckDuckGo** - reply supported on free
-- **SimpleLogin** - reply supported on free (up to 10 aliases)
-- **Addy.io** - reply requires paid plan
+No. They see the alias as the sender. Your real address stays hidden unless you share it.
 
 </details>
 
 <details>
-<summary><strong>What if a provider shuts down?</strong></summary>
+<summary>Can I reply from my alias?</summary>
 
-> ⚠️ **Real example:** Skiff was acquired by Notion in 2024 and fully shut down, leaving users scrambling to migrate.
-
-**Mitigation:**
-- Keep your main inbox active
-- Document all alias → service mappings
-- Prefer providers with migration export tools
-- Consider a custom domain so you can redirect aliases to a new provider
+Yes on most paid plans. DuckDuckGo and SimpleLogin allow replies on the free plan. Addy.io requires a paid plan.
 
 </details>
 
 <details>
-<summary><strong>Are aliases safe for banking?</strong></summary>
+<summary>What if a provider shuts down?</summary>
 
-Yes - but migrate critical accounts last. Choose a stable, well-funded provider (e.g. SimpleLogin/Proton) for high-risk accounts.
-
-</details>
-
-<details>
-<summary><strong>How many aliases do I need?</strong></summary>
-
-Most people need 10–50. Start with categories: shopping, social, newsletters, work, disposable.
+Keep your main inbox active, record every alias to account mapping, prefer providers with export tools, and use a custom domain so you can redirect aliases later. Skiff shut down in 2024.
 
 </details>
 
 <details>
-<summary><strong>Does SimpleLogin Premium include Proton Pass?</strong></summary>
+<summary>Are aliases safe for banking?</summary>
 
-Yes. As of November 2024, SimpleLogin Premium includes Proton Pass Plus features (password manager, vault sharing, dark web monitoring, 2FA authenticator) at no extra cost - and vice versa.
+Yes. Migrate critical accounts last and use a stable provider.
 
 </details>
 
 <details>
-<summary><strong>What's the difference between Addy.io Lite and Pro?</strong></summary>
+<summary>How many aliases do I need?</summary>
 
-- **Lite ($1/mo):** 1 custom domain, 50 shared-domain aliases, 6 total usernames, GPG, API
-- **Pro ($3/mo annual):** 20 custom domains, unlimited shared aliases, 21 usernames, analytics, webhooks, bulk ops
+Start with a few categories such as shopping, social, newsletters, work and disposable, then add aliases as you need them.
 
 </details>
 
----
+<details>
+<summary>Does SimpleLogin Premium include Proton Pass?</summary>
+
+Yes. Proton Pass premium features are included with SimpleLogin Premium, and the reverse also applies.
+
+</details>
+
+<details>
+<summary>What is the difference between Addy.io Lite and Pro?</summary>
+
+- **Lite ($1/mo):** 1 custom domain, 50 shared aliases, 50 replies per day and 100MB bandwidth.
+ - **Pro ($3/mo annual):** Unlimited shared aliases, 20 domains, 200 replies per day and unlimited bandwidth.
+
+</details>
 
 ## Additional Resources
 
 ### Official Documentation
 - [Addy.io Help Center](https://addy.io/help/)
 - [SimpleLogin Documentation](https://simplelogin.io/docs/)
-- [Forward Email Documentation](https://forwardemail.net/en/docs)
+- [Forward Email Documentation](https://forwardemail.net/en/blog/docs)
 - [DuckDuckGo Email Help](https://duckduckgo.com/duckduckgo-help-pages/email-protection/)
 - [Firefox Relay Support](https://support.mozilla.org/en-US/products/relay)
 - [StartMail Help Center](https://support.startmail.com)
-- [Cloaked Help Center](https://support.cloaked.app)
+- [Cloaked Help Center](https://help.cloaked.app/hc/en-us)
 
 ### Privacy & Security Guides
 - [Privacy Guides - Email Aliasing](https://www.privacyguides.org/en/email-aliasing/) - Independent analysis
@@ -556,51 +441,26 @@ Yes. As of November 2024, SimpleLogin Premium includes Proton Pass Plus features
 - [r/SimpleLogin](https://www.reddit.com/r/SimpleLogin)
 - [r/addy_io](https://www.reddit.com/r/addy_io/)
 
-[(↑ Back to top)](#table-of-contents)
+[(↑ Back to top)](#email-aliasing-comparison)
 
 ---
 
 ## Contributing
 
-Found outdated info or want to add a provider? Contributions keep this guide accurate.
-
-**Standards:**
-- Source from official docs, pricing pages, and privacy policies only
-- Include links and verification dates in PRs/issues
-- Neutral tone; accuracy first
-
-**Quick contributions welcome:**
-- Pricing/feature corrections (with source links)
-- New provider suggestions (include free/paid plans, jurisdiction, security features)
-
-> For detailed guidelines: [CONTRIBUTING.md](CONTRIBUTING.md)
-
-[(↑ Back to top)](#table-of-contents)
-
----
+Found outdated information or want to add a provider? See [CONTRIBUTING.md](CONTRIBUTING.md). Include source links and a verification date.
 
 ## License
 
-**MIT License** - see [LICENSE](LICENSE.md)
-
-- Free to use, modify, and distribute with attribution
-- No warranty; information provided as-is
-
-```
-Source: Email Aliasing Comparison Guide
-Author: github.com/fynks/email-aliasing-comparison
-License: MIT
-```
+[MIT](LICENSE.md). Free to use, modify and distribute with attribution. Information is provided as is.
 
 ---
 
 ### Disclaimer
-Always verify current pricing, limits, and policies directly from official provider sites before making decisions. The authors are not affiliated with any email aliasing provider.
+Always verify current pricing, limits and policies on official provider sites. The authors are not affiliated with any provider.
 
----
-
+<br>
 <div align="center">
 
-⚡ Made with ❤️ by [fynks](https://github.com/fynks)
+Maintained by [fynks](https://github.com/fynks)
 
 </div>

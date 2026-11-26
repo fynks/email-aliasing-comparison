@@ -1,96 +1,53 @@
-# Contributing to Email Aliasing Comparison
+# Contributing
 
-Thank you for helping keep this guide accurate and up-to-date! 🎉
+Thanks for helping keep this comparison accurate.
 
-## Quick Contributions
+## Most useful updates
 
-### Updates (Most Needed)
-- **Pricing changes**: Include screenshot/link + date verified
-- **New features**: Provider updates, new tiers, policy changes
-- **Provider additions**: Must include free/paid plans, jurisdiction, security analysis
-- **Broken links**: Fix dead URLs in resources section
+- Pricing changes: link the official pricing page and add the date checked
+- New features, plans or policy changes
+- Provider additions: include free and paid plans, jurisdiction and security features
+- Broken links in the resources section
+- Typos and clearer wording
 
-### Content Improvements
-- Typo fixes and grammar improvements
-- Clarify confusing sections
-- Add missing comparison criteria
-- Update outdated screenshots or examples
+## How we verify information
 
-## How We Verify Information
+- Use official documentation, pricing pages and privacy policies
+- Add a source link and verification date for every pricing or feature claim
+- Keep comparison tables consistent
+- No affiliate links or promotional content
 
-**Always include sources:**
-- Link to official docs/pricing pages/privacy policies
-- Screenshot for pricing changes
-- Date when information was verified
-- Your testing methodology (if applicable)
+## Making changes
 
-**Quality standards:**
-- ✅ Accuracy first, neutral tone
-- ✅ Include verification dates for pricing/feature claims
-- ✅ Keep table formatting consistent
-- ❌ No affiliate links or promotional content
+Small edits: use the GitHub web editor. Put the source and date in the commit message, for example `Update Addy.io pricing (verified 2026-11-26)`.
 
-## Making Changes
+Larger changes:
 
-### Small Edits
-- Use GitHub's web editor for typos, links, small updates
-- Include source/date in commit message: `Update Addy.io pricing (verified 2025-09-11)`
+1. Fork the repository
+2. Create a branch, for example `fix/pricing-updates`
+3. Make the change following the style guide below
+4. Run `bun run docs:build` if you change VitePress files. Use the latest Bun 1.4.x and Node 26.x patches, as set in `engines` and `.nvmrc`
+5. Open a pull request with sources listed
 
-### Larger Changes
-1. **Fork** the repository
-2. **Create branch**: `feature/add-newprovider` or `fix/pricing-updates`
-3. **Make changes** following our style guide
-4. **Test locally** if editing VitePress config
-5. **Submit PR** with clear description and sources
+## New provider checklist
 
-### New Provider Additions
-Must include:
-- Free tier details (limits, features)
+- Free tier limits and features
 - Paid plan comparison
-- Jurisdiction and GDPR compliance
-- Security features (2FA, encryption)
-- Reply support capabilities
-- Data retention/privacy policy summary
+- Jurisdiction and GDPR status
+- Security features such as two factor and encryption
+- Reply support
+- Short privacy and retention summary
 
-## Style Guidelines
+## Style guide
 
-### Tables
-- Use consistent formatting across all comparison tables
-- Include flag emojis for jurisdiction: 🇺🇸 🇪🇺 🇨🇭 etc.
-- Price format: `$1/mo` or `Free` or `from $0.99/mo`
-- Features: ✅ ❌ or descriptive text
+Tables: keep formatting consistent. Write jurisdictions as plain text, for example Netherlands or Switzerland. Use prices like `$1/mo`, `Free` or `from $0.99/mo`. Use `Yes` and `No` for binary features.
 
-### Links
-- Use descriptive link text: `[Provider Documentation](url)` 
-- Avoid "click here" or bare URLs
-- Check all links work before submitting
+Links: use descriptive text such as `[SimpleLogin documentation](url)`. Avoid bare URLs and check that links work.
 
-### Tone
-- Neutral and factual
-- No marketing language or bias
-- Focus on helping users make informed decisions
-- Include both pros and cons
+Tone: neutral, factual and concise. Include both pros and cons. No marketing language.
 
-## Review Process
+## Review
 
-**We review for:**
-- Accuracy of claims and sources
-- Neutral perspective
-- Consistent formatting
-- Complete information (no missing comparison criteria)
-- Clear commit messages and PR descriptions
-- Proper testing if applicable
+Pull requests are checked for accuracy, sources, neutral tone, consistent formatting, complete comparison criteria and a clear description.
 
-
-## Need Help?
-
-**Before contributing:**
-- Check existing [issues](https://github.com/fynks/email-aliasing-comparison/issues) for similar updates
-- For major changes, create an issue first to discuss approach
-
-**Questions?**
-- Create an issue with `question` label
-- Include specific section you're asking about
-- Mention if you're planning to contribute the fix
-
-Thank you for helping users make better email privacy decisions! 🔒📧
+For major changes, open an issue first. For questions, open an issue with the `question` label. See existing [issues](https://github.com/fynks/email-aliasing-comparison/issues) before starting.
