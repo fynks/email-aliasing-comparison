@@ -12,7 +12,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/fynks/email-aliasing-comparison?style=for-the-badge&logo=github&label=Last%20Update)](https://github.com/fynks/email-aliasing-comparison/commits)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-**Compare 12+ email alias services by features, pricing, and privacy**
+**Compare 13+ email alias services by features, pricing, and privacy**
 
 [Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
 
@@ -53,6 +53,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 
 - **Built in:** Gmail `+` tags and Outlook aliases. Free and instant, but easy to guess and cannot be disabled one by one.
 - **Dedicated services:** Addy.io, SimpleLogin, Forward Email and others. Per alias control, custom domains, replies, rules and APIs.
+- **Browser-integrated:** Brave Email Aliases generates random forwarding addresses inside the browser's email fields. A Brave account is required; replies are not yet supported.
 
 [Privacy Guides](https://privacyguides.org/en/email-aliasing) recommends Addy.io and SimpleLogin as dedicated aliasing services.
 
@@ -67,6 +68,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | Strongest privacy | SimpleLogin | Swiss based, Proton backed, PGP and WebAuthn |
 | Apple devices | Hide My Email | Built into iCloud+ on iOS and macOS |
 | Self hosting | Forward Email | Open source, unlimited domains |
+| Already in Brave | Brave Email Aliases | 20 free aliases generated right in the email field, no extra app |
 | All in one privacy | Ivy | Email, phone and card masking plus password manager |
 
 > [!NOTE]
@@ -79,6 +81,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 - **DuckDuckGo Email.** Free, unlimited `@duck.com` aliases with tracker removal. Only `@duck.com`, no custom domain.
 - **Addy.io.** From $1/mo, unlimited standard aliases, replies and a custom domain. Smaller team than Proton.
 - **SimpleLogin.** From $4/mo, unlimited aliases, PGP and Proton Pass premium included. Free plan stops at 10 aliases.
+- **Brave Email Aliases.** 20 free aliases generated inside Brave's email fields. Forwarding only (no replies yet) and desktop only.
 
 ---
 
@@ -100,6 +103,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | [StartMail](https://www.startmail.com) | Netherlands | 7 day trial | from $2.50/mo | Yes | No |
 | [Erine.email](https://erine.email) | France | Unlimited | Free | Yes | Yes |
 | [Apple Hide My Email](https://support.apple.com/en-us/102548) | USA | iCloud+ required | from $0.99/mo | Yes | No |
+| [Brave Email Aliases](https://brave.com/privacy-updates/41-email-aliases-limit-bump/) | USA | 20 aliases, desktop only | Free only | No | Partial |
 
 > [!IMPORTANT]
 > **Skiff** was acquired by Notion in 2024 and shut down. Provider risk is real, so keep a backup plan.
@@ -118,6 +122,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | Forward Email | Unlimited on your domain | No | Yes | Forwarding only on free |
 | 33Mail | Unlimited | Paid | No | Simple forwarding |
 | AdGuard Mail | Limited | No | No | Temporary aliases |
+| Brave Email Aliases | 20 | No | No | Built into Brave browser, needs a Brave account |
 
 > [!NOTE]
 > Addy.io shared aliases are `@addy.io`. Unlimited standard aliases are `@username.addy.io`.
@@ -143,6 +148,9 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 
 > [!IMPORTANT]
 > Unlimited means no fixed cap, subject to fair use. Regional prices vary.
+
+> [!NOTE]
+> **Brave Email Aliases** is free only — no paid plan exists yet. A Premium tier with more aliases and custom domains is planned but not available.
 
 ---
 
@@ -202,6 +210,54 @@ Both are open source and can be self hosted.
 
 ---
 
+## Brave Email Aliases
+
+Brave Email Aliases is a forwarding service built into the Brave browser. It generates random addresses on the `@bravealias.com` domain that forward to your real inbox, so websites never learn your personal address. It was launched in desktop version **1.94** (Aug 2026) with 5 free aliases, and the free limit was raised to **20 aliases** in desktop version **1.99.41** (Dec 2026).
+
+Aliases are free, but you need a **Brave Account** — separate from the Brave Premium account used for services like the Brave VPN. Creating an account requires email verification, and sign-in uses the OPAQUE protocol, so your password never leaves your device.
+
+**How to use:**
+
+1. Go to `brave://settings/email-aliases`, log in to (or create) a Brave Account, and verify your email.
+2. On any site that asks for an email, click the **New Email Alias** prompt in the email field. If it does not appear, right-click the field and choose **New Email Alias**.
+3. Manage aliases in **Settings > Autofill & Passwords > Email Aliases**. You can refresh a generated address, add a note, copy it, or delete it.
+
+### Brave Email Aliases at a Glance
+
+| Feature | Details |
+|---------|---------|
+| Alias domain | `@bravealias.com` (random generated addresses) |
+| Free aliases | 20 (raised from 5 in Dec 2026) |
+| Reply from alias | No (two-way replies planned) |
+| Custom domain | No (planned with a future Premium tier) |
+| Platform | Desktop only (Windows, macOS, Linux); Android and iOS in progress |
+| Account required | Yes — Brave Account, separate from Brave Premium |
+| Login security | OPAQUE (RFC 9807); password never sent to Brave |
+| Notes | Stored locally; end-to-end encrypted across devices via Brave Sync |
+| Forwarding | Amazon Web Services (AWS); failed deliveries retried for up to 24 hours |
+| Delivery | Emails deleted from Brave servers within seconds of delivery |
+| Spam/virus filtering | Yes (AWS SES verdicts), needed to maintain sending reputation |
+
+> [!IMPORTANT]
+> Brave does not read the contents of emails sent to an alias. Messages are processed only for standard spam and virus filtering, then deleted. The account email and all aliases are stored encrypted at rest.
+
+**Privacy details:**
+
+- Brave logs receipt timestamps, alias IDs, message IDs, SES verdicts (spam, virus, SPF, DKIM, DMARC) and a filtered subset of headers. It does not log message content or sender information.
+- Statistics for a received email are deleted after 7 days; log events are deleted within 14 days.
+- Notes you add to an alias are stored locally on your device, or end-to-end encrypted between devices when Brave Sync is enabled.
+
+**Limitations:**
+
+- Desktop only — mobile support is in development.
+- No replying from an alias and no custom domains yet; a Premium tier is planned.
+- Some sites reject `@bravealias.com` addresses because the domain appears on disposable-email blocklists.
+- Some forwarded mail may initially land in spam while Brave builds its sending reputation; mark such messages as "not spam."
+
+**Sources:** [Brave privacy update: 20 free aliases (Dec 2026)](https://brave.com/privacy-updates/41-email-aliases-limit-bump/), [Brave Email Alias help center](https://support.brave.app/hc/en-us/articles/45530506862349-What-is-a-Brave-Email-Alias). Verified 2026-12-04.
+
+---
+
 # Privacy and Security Analysis
 
 ## Data Collection and Retention
@@ -223,6 +279,7 @@ Both are open source and can be self hosted.
 | Cloaked | Deleted after forwarding | Standard logs | Identity data |
 | StartMail | Stored, full mailbox | Standard logs | PGP available |
 | Apple Hide My Email | Deleted after forwarding | Apple policy | iCloud account data |
+| Brave | Deleted within seconds of delivery | Minimal, no sender info; logs deleted in 14 days | AWS SES spam/virus filtering; notes local or E2E via Sync |
 
 > [!TIP]
 > Aliasing hides your address, not your message content. Use PGP with contacts who need content privacy.
@@ -238,7 +295,7 @@ Both are open source and can be self hosted.
 | Erine.email | France | EU legal process |
 | AdGuard Mail | Cyprus | EU legal process |
 | 33Mail | UK | UK legal process |
-| Forward Email, DuckDuckGo, Firefox Relay, Ivy, Cloaked, Apple | USA | US law, several publish transparency reports |
+| Forward Email, DuckDuckGo, Firefox Relay, Ivy, Cloaked, Apple, Brave | USA | US law, several publish transparency reports |
 
 ---
 
@@ -253,6 +310,7 @@ Both are open source and can be self hosted.
 | 33Mail | Basic forwarding stays | Medium |
 | Cloaked | Aliases deleted | High |
 | StartMail | Mailbox closes, export first | High |
+| Brave Email Aliases | No paid plan to cancel; deleting your Brave account deactivates aliases | Low |
 
 > [!IMPORTANT]
 > Export your alias to service map before any upgrade, downgrade or cancellation.
@@ -399,6 +457,13 @@ Start with a few categories such as shopping, social, newsletters, work and disp
 </details>
 
 <details>
+<summary>Is Brave Email Aliases free?</summary>
+
+Yes. Brave offers 20 free aliases on desktop (raised from 5 in December 2026). Replying from an alias and custom domains are not available yet; a Premium tier is planned.
+
+</details>
+
+<details>
 <summary>Does SimpleLogin Premium include Proton Pass?</summary>
 
 Yes. Proton Pass premium features are included with SimpleLogin Premium, and the reverse also applies.
@@ -423,6 +488,8 @@ Yes. Proton Pass premium features are included with SimpleLogin Premium, and the
 - [Firefox Relay Support](https://support.mozilla.org/en-US/products/relay)
 - [StartMail Help Center](https://support.startmail.com)
 - [Cloaked Help Center](https://help.cloaked.app/hc/en-us)
+- [Brave Email Alias Help Center](https://support.brave.app/hc/en-us/articles/45530506862349-What-is-a-Brave-Email-Alias)
+- [Brave: 20 free email aliases](https://brave.com/privacy-updates/41-email-aliases-limit-bump/) - Privacy update, Dec 2026
 
 ### Privacy & Security Guides
 - [Privacy Guides - Email Aliasing](https://www.privacyguides.org/en/email-aliasing/) - Independent analysis

@@ -29,21 +29,21 @@ export default defineConfig({
     ['meta', { name: 'robots', content: 'index, follow' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'Email Aliasing Comparison' }],
-    ['meta', { property: 'og:description', content: 'Compare 12+ email alias services by features, pricing, privacy and security.' }],
+    ['meta', { property: 'og:description', content: 'Compare 13+ email alias services by features, pricing, privacy and security.' }],
     ['meta', { property: 'og:url', content: site }],
     ['meta', { property: 'og:image', content: `${site}/og.png` }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:title', content: 'Email Aliasing Comparison' }],
-    ['meta', { name: 'twitter:description', content: 'Compare 12+ email alias services by features, pricing, privacy and security.' }],
+    ['meta', { name: 'twitter:description', content: 'Compare 13+ email alias services by features, pricing, privacy and security.' }],
     ['meta', { name: 'twitter:image', content: `${site}/og.png` }],
     ['meta', { name: 'google-site-verification', content: 'yh6OZ9qZhOAVRs3tkFAwwBYIb3BKrveBy6C0QEVHpw0' }],
     ['script', { type: 'application/ld+json' }, JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: 'Email Aliasing Comparison',
-      description: 'Compare 12+ email alias services by features, pricing, privacy and security.',
+      description: 'Compare 13+ email alias services by features, pricing, privacy and security.',
       url: site,
       inLanguage: 'en-US'
     })],
@@ -115,7 +115,8 @@ export default defineConfig({
           { text: 'Quick Reference Table', link: '/#quick-reference-table' },
           { text: 'Free Plans', link: '/#free-plans-detailed-comparison' },
           { text: 'Paid Plans', link: '/#paid-plans-detailed-comparison' },
-          { text: 'Addy.io vs SimpleLogin', link: '/#addy-io-vs-simplelogin' }
+          { text: 'Addy.io vs SimpleLogin', link: '/#addy-io-vs-simplelogin' },
+          { text: 'Brave Email Aliases', link: '/#brave-email-aliases' }
         ]
       },
       {
@@ -155,7 +156,8 @@ export default defineConfig({
             { text: 'Quick Reference Table', link: '/#quick-reference-table' },
             { text: 'Free Plans', link: '/#free-plans-detailed-comparison' },
             { text: 'Paid Plans', link: '/#paid-plans-detailed-comparison' },
-            { text: 'Addy.io vs SimpleLogin', link: '/#addy-io-vs-simplelogin' }
+            { text: 'Addy.io vs SimpleLogin', link: '/#addy-io-vs-simplelogin' },
+            { text: 'Brave Email Aliases', link: '/#brave-email-aliases' }
           ]
         },
         {
