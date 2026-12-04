@@ -14,8 +14,6 @@
 
 **Compare 13+ email alias services by features, pricing, and privacy**
 
-*Last updated: December 2026*
-
 [Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
 
 </div>
