@@ -14,6 +14,8 @@
 
 **Compare 13+ email alias services by features, pricing, and privacy**
 
+*Last updated: December 2026*
+
 [Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
 
 </div>
@@ -122,7 +124,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | Forward Email | Unlimited on your domain | No | Yes | Forwarding only on free |
 | 33Mail | Unlimited | Paid | No | Simple forwarding |
 | AdGuard Mail | Limited | No | No | Temporary aliases |
-| Brave Email Aliases | 20 | No | No | Built into Brave browser, needs a Brave account |
+| Brave Email Aliases | 20 | No | No | Built into Brave browser, desktop only, needs a Brave account |
 
 > [!NOTE]
 > Addy.io shared aliases are `@addy.io`. Unlimited standard aliases are `@username.addy.io`.
@@ -150,7 +152,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 > Unlimited means no fixed cap, subject to fair use. Regional prices vary.
 
 > [!NOTE]
-> **Brave Email Aliases** is free only — no paid plan exists yet. A Premium tier with more aliases and custom domains is planned but not available.
+> **Brave Email Aliases** is free only. No paid plan exists yet; a Premium tier with more aliases and custom domains is planned but not available.
 
 ---
 
@@ -207,54 +209,6 @@ Both are open source and can be self hosted.
 | Encryption at rest | Partial (recipients) | Partial (standard) |
 
 </details><br>
-
----
-
-## Brave Email Aliases
-
-Brave Email Aliases is a forwarding service built into the Brave browser. It generates random addresses on the `@bravealias.com` domain that forward to your real inbox, so websites never learn your personal address. It was launched in desktop version **1.94** (Aug 2026) with 5 free aliases, and the free limit was raised to **20 aliases** in desktop version **1.99.41** (Dec 2026).
-
-Aliases are free, but you need a **Brave Account** — separate from the Brave Premium account used for services like the Brave VPN. Creating an account requires email verification, and sign-in uses the OPAQUE protocol, so your password never leaves your device.
-
-**How to use:**
-
-1. Go to `brave://settings/email-aliases`, log in to (or create) a Brave Account, and verify your email.
-2. On any site that asks for an email, click the **New Email Alias** prompt in the email field. If it does not appear, right-click the field and choose **New Email Alias**.
-3. Manage aliases in **Settings > Autofill & Passwords > Email Aliases**. You can refresh a generated address, add a note, copy it, or delete it.
-
-### Brave Email Aliases at a Glance
-
-| Feature | Details |
-|---------|---------|
-| Alias domain | `@bravealias.com` (random generated addresses) |
-| Free aliases | 20 (raised from 5 in Dec 2026) |
-| Reply from alias | No (two-way replies planned) |
-| Custom domain | No (planned with a future Premium tier) |
-| Platform | Desktop only (Windows, macOS, Linux); Android and iOS in progress |
-| Account required | Yes — Brave Account, separate from Brave Premium |
-| Login security | OPAQUE (RFC 9807); password never sent to Brave |
-| Notes | Stored locally; end-to-end encrypted across devices via Brave Sync |
-| Forwarding | Amazon Web Services (AWS); failed deliveries retried for up to 24 hours |
-| Delivery | Emails deleted from Brave servers within seconds of delivery |
-| Spam/virus filtering | Yes (AWS SES verdicts), needed to maintain sending reputation |
-
-> [!IMPORTANT]
-> Brave does not read the contents of emails sent to an alias. Messages are processed only for standard spam and virus filtering, then deleted. The account email and all aliases are stored encrypted at rest.
-
-**Privacy details:**
-
-- Brave logs receipt timestamps, alias IDs, message IDs, SES verdicts (spam, virus, SPF, DKIM, DMARC) and a filtered subset of headers. It does not log message content or sender information.
-- Statistics for a received email are deleted after 7 days; log events are deleted within 14 days.
-- Notes you add to an alias are stored locally on your device, or end-to-end encrypted between devices when Brave Sync is enabled.
-
-**Limitations:**
-
-- Desktop only — mobile support is in development.
-- No replying from an alias and no custom domains yet; a Premium tier is planned.
-- Some sites reject `@bravealias.com` addresses because the domain appears on disposable-email blocklists.
-- Some forwarded mail may initially land in spam while Brave builds its sending reputation; mark such messages as "not spam."
-
-**Sources:** [Brave privacy update: 20 free aliases (Dec 2026)](https://brave.com/privacy-updates/41-email-aliases-limit-bump/), [Brave Email Alias help center](https://support.brave.app/hc/en-us/articles/45530506862349-What-is-a-Brave-Email-Alias). Verified 2026-12-04.
 
 ---
 
