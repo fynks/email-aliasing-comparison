@@ -104,6 +104,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | [Erine.email](https://erine.email) | France | Unlimited | Free | Yes | Yes |
 | [Apple Hide My Email](https://support.apple.com/en-us/102548) | USA | iCloud+ required | from $0.99/mo | Yes | No |
 | [Brave Email Aliases](https://brave.com/privacy-updates/41-email-aliases-limit-bump/) | USA | 20 aliases, desktop only | Free only | No | Partial |
+| [VaelMail](https://vaelmail.com) | Sweden | 50 random, 3 custom | €5/mo (€48/yr) | Paid (`@reca.st`/`@extradit.ing`) | No |
 
 > [!IMPORTANT]
 > **Skiff** was acquired by Notion in 2024 and shut down. Provider risk is real, so keep a backup plan.
@@ -123,6 +124,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | 33Mail | Unlimited | Paid | No | Simple forwarding |
 | AdGuard Mail | Limited | No | No | Temporary aliases |
 | Brave Email Aliases | 20 | No | No | Built into Brave browser, desktop only, needs a Brave account |
+| VaelMail | 50 random + 3 custom | No | No | Full inbox included, receive-only `@vael.pw` aliases, no phone required |
 
 > [!NOTE]
 > Addy.io shared aliases are `@addy.io`. Unlimited standard aliases are `@username.addy.io`.
@@ -145,6 +147,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | Cloaked | $9.99/mo ($119.99/yr) | Unlimited | Yes | Identity data removal |
 | StartMail Personal | $2.50/mo first year | Unlimited | Yes | Renews $4.99/mo, 20GB, PGP |
 | Apple iCloud+ | from $0.99/mo | Up to 1,000 | Yes | Built into Apple Mail |
+| VaelMail Plus | €5/mo (€48/yr) | Fair use random (`10k`), 50 custom | Yes (`@reca.st` / `@extradit.ing`) | Prepaid (Monero/crypto or Telegram Stars), 1 GB inbox, 3 custom domains (receive-only) |
 
 > [!IMPORTANT]
 > Unlimited means no fixed cap, subject to fair use. Regional prices vary.
@@ -232,6 +235,7 @@ Both are open source and can be self hosted.
 | StartMail | Stored, full mailbox | Standard logs | PGP available |
 | Apple Hide My Email | Deleted after forwarding | Apple policy | iCloud account data |
 | Brave | Deleted within seconds of delivery | Minimal, no sender info; logs deleted in 14 days | AWS SES spam/virus filtering; notes local or E2E via Sync |
+| VaelMail | Stored in full mailbox | Minimal / anti-abuse | Opt-in sealed mailbox (`mail_crypt`), in-browser OpenPGP, verified 2026-12-07 |
 
 > [!TIP]
 > Aliasing hides your address, not your message content. Use PGP with contacts who need content privacy.
@@ -245,6 +249,7 @@ Both are open source and can be self hosted.
 | SimpleLogin | Switzerland | Swiss or EU legal process |
 | Addy.io, StartMail | Netherlands | EU legal process |
 | Erine.email | France | EU legal process |
+| VaelMail | Sweden | Swedish / EU legal process; publishes PGP warrant canary |
 | AdGuard Mail | Cyprus | EU legal process |
 | 33Mail | UK | UK legal process |
 | Forward Email, DuckDuckGo, Firefox Relay, Ivy, Cloaked, Apple, Brave | USA | US law, several publish transparency reports |
@@ -263,6 +268,7 @@ Both are open source and can be self hosted.
 | Cloaked | Aliases deleted | High |
 | StartMail | Mailbox closes, export first | High |
 | Brave Email Aliases | No paid plan to cancel; deleting your Brave account deactivates aliases | Low |
+| VaelMail | Prepaid Plus reverts to Free after 30-day grace period; no auto-renewal | Low |
 
 > [!IMPORTANT]
 > Export your alias to service map before any upgrade, downgrade or cancellation.
@@ -442,6 +448,7 @@ Yes. Proton Pass premium features are included with SimpleLogin Premium, and the
 - [Cloaked Help Center](https://help.cloaked.app/hc/en-us)
 - [Brave Email Alias Help Center](https://support.brave.app/hc/en-us/articles/45530506862349-What-is-a-Brave-Email-Alias)
 - [Brave: 20 free email aliases](https://brave.com/privacy-updates/41-email-aliases-limit-bump/) - Privacy update, Dec 2026
+- [VaelMail Aliases Documentation](https://vaelmail.com/features/receive-only-aliases), [Pricing](https://vaelmail.com/pricing), and [Security](https://vaelmail.com/security) - Verified 2026-12-07
 
 ### Privacy & Security Guides
 - [Privacy Guides - Email Aliasing](https://www.privacyguides.org/en/email-aliasing/) - Independent analysis
