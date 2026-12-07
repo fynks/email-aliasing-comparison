@@ -235,7 +235,7 @@ Both are open source and can be self hosted.
 | StartMail | Stored, full mailbox | Standard logs | PGP available |
 | Apple Hide My Email | Deleted after forwarding | Apple policy | iCloud account data |
 | Brave | Deleted within seconds of delivery | Minimal, no sender info; logs deleted in 14 days | AWS SES spam/virus filtering; notes local or E2E via Sync |
-| HideMail | Deleted after delivery | Keyed hash of sign-up IP only | Mail over the daily limit held encrypted up to 7 days |
+| HideMail | Deleted after delivery | Keyed hash of sign-up IP only | Mail it cannot forward right away (over the daily limit, spam, bounced, unconfirmed inbox) held encrypted up to 7 days |
 
 > [!TIP]
 > Aliasing hides your address, not your message content. Use PGP with contacts who need content privacy.
