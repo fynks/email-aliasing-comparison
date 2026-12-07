@@ -104,6 +104,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | [Erine.email](https://erine.email) | France | Unlimited | Free | Yes | Yes |
 | [Apple Hide My Email](https://support.apple.com/en-us/102548) | USA | iCloud+ required | from $0.99/mo | Yes | No |
 | [Brave Email Aliases](https://brave.com/privacy-updates/41-email-aliases-limit-bump/) | USA | 20 aliases, desktop only | Free only | No | Partial |
+| [HideMail](https://hidemail.app) | Israel | 10 aliases | $4/mo | Free | No |
 
 > [!IMPORTANT]
 > **Skiff** was acquired by Notion in 2024 and shut down. Provider risk is real, so keep a backup plan.
@@ -123,6 +124,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | 33Mail | Unlimited | Paid | No | Simple forwarding |
 | AdGuard Mail | Limited | No | No | Temporary aliases |
 | Brave Email Aliases | 20 | No | No | Built into Brave browser, desktop only, needs a Brave account |
+| HideMail | 10 | Yes, 5/day | Yes, 1 domain | 100 forwarded emails a day, servers in Germany |
 
 > [!NOTE]
 > Addy.io shared aliases are `@addy.io`. Unlimited standard aliases are `@username.addy.io`.
@@ -145,6 +147,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | Cloaked | $9.99/mo ($119.99/yr) | Unlimited | Yes | Identity data removal |
 | StartMail Personal | $2.50/mo first year | Unlimited | Yes | Renews $4.99/mo, 20GB, PGP |
 | Apple iCloud+ | from $0.99/mo | Up to 1,000 | Yes | Built into Apple Mail |
+| HideMail Premium | $4/mo or $8.99/3 mo | Unlimited | 100/day | 5 domains with catch-all, 1,000 emails/day |
 
 > [!IMPORTANT]
 > Unlimited means no fixed cap, subject to fair use. Regional prices vary.
@@ -232,6 +235,7 @@ Both are open source and can be self hosted.
 | StartMail | Stored, full mailbox | Standard logs | PGP available |
 | Apple Hide My Email | Deleted after forwarding | Apple policy | iCloud account data |
 | Brave | Deleted within seconds of delivery | Minimal, no sender info; logs deleted in 14 days | AWS SES spam/virus filtering; notes local or E2E via Sync |
+| HideMail | Deleted after delivery | Keyed hash of sign-up IP only | Mail over the daily limit held encrypted up to 7 days |
 
 > [!TIP]
 > Aliasing hides your address, not your message content. Use PGP with contacts who need content privacy.
@@ -246,6 +250,7 @@ Both are open source and can be self hosted.
 | Addy.io, StartMail | Netherlands | EU legal process |
 | Erine.email | France | EU legal process |
 | AdGuard Mail | Cyprus | EU legal process |
+| HideMail | Israel, servers in Germany | Israeli legal process, EU adequacy decision |
 | 33Mail | UK | UK legal process |
 | Forward Email, DuckDuckGo, Firefox Relay, Ivy, Cloaked, Apple, Brave | USA | US law, several publish transparency reports |
 
@@ -263,6 +268,7 @@ Both are open source and can be self hosted.
 | Cloaked | Aliases deleted | High |
 | StartMail | Mailbox closes, export first | High |
 | Brave Email Aliases | No paid plan to cancel; deleting your Brave account deactivates aliases | Low |
+| HideMail | Existing aliases keep forwarding, new ones stop past 10 | Low |
 
 > [!IMPORTANT]
 > Export your alias to service map before any upgrade, downgrade or cancellation.
