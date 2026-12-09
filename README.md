@@ -104,6 +104,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | [Erine.email](https://erine.email) | France | Unlimited | Free | Yes | Yes |
 | [Apple Hide My Email](https://support.apple.com/en-us/102548) | USA | iCloud+ required | from $0.99/mo | Yes | No |
 | [Brave Email Aliases](https://brave.com/privacy-updates/41-email-aliases-limit-bump/) | USA | 20 aliases, desktop only | Free only | No | Partial |
+| [Email Monster](https://eml.monster) | Israel | Unlimited aliases, 40 emails/month | $2.99/mo | No | No |
 
 > [!IMPORTANT]
 > **Skiff** was acquired by Notion in 2024 and shut down. Provider risk is real, so keep a backup plan.
@@ -123,9 +124,13 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | 33Mail | Unlimited | Paid | No | Simple forwarding |
 | AdGuard Mail | Limited | No | No | Temporary aliases |
 | Brave Email Aliases | 20 | No | No | Built into Brave browser, desktop only, needs a Brave account |
+| Email Monster | Unlimited | No | No | 40 received emails/month, 1 newsletter digest, no attachments |
 
 > [!NOTE]
 > Addy.io shared aliases are `@addy.io`. Unlimited standard aliases are `@username.addy.io`.
+
+> [!NOTE]
+> Email Monster aliases are `anything@username.eml.monster`, created on the fly with no setup, and each can be switched off from the dashboard or from a link at the top of every forwarded email. It can also hold mail from chosen senders or aliases and deliver it as one weekly or monthly digest. Sources: [Email Monster pricing](https://eml.monster/pricing), [Email Monster FAQ](https://eml.monster/faq) (verified 2026-12-09).
 
 ---
 
@@ -145,6 +150,7 @@ Think of it like a P.O. Box for your email - you hand out forwarding addresses, 
 | Cloaked | $9.99/mo ($119.99/yr) | Unlimited | Yes | Identity data removal |
 | StartMail Personal | $2.50/mo first year | Unlimited | Yes | Renews $4.99/mo, 20GB, PGP |
 | Apple iCloud+ | from $0.99/mo | Up to 1,000 | Yes | Built into Apple Mail |
+| Email Monster Premium | $2.99/mo or $6.99/yr | Unlimited | No | Unlimited emails (fair use) and digests, no attachments |
 
 > [!IMPORTANT]
 > Unlimited means no fixed cap, subject to fair use. Regional prices vary.
@@ -247,6 +253,7 @@ Both are open source and can be self hosted.
 | Erine.email | France | EU legal process |
 | AdGuard Mail | Cyprus | EU legal process |
 | 33Mail | UK | UK legal process |
+| Email Monster | Israel | Israeli legal process |
 | Forward Email, DuckDuckGo, Firefox Relay, Ivy, Cloaked, Apple, Brave | USA | US law, several publish transparency reports |
 
 ---
