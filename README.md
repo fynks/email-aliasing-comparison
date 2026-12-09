@@ -14,7 +14,7 @@
 
 **Compare 13+ email alias services by features, pricing, and privacy**
 
-[Quick Start](#provider-selector) ‚Ä¢ [Comparisons](#quick-reference-table) ‚Ä¢ [Privacy & Security](#privacy-and-security-analysis) ‚Ä¢ [Best Practices](#best-practices) ‚Ä¢ [FAQ](#frequently-asked-questions)
+[Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
 
 </div>
 
@@ -324,7 +324,7 @@ Both are open source and can be self hosted.
 |---------|-------|-------|
 | Random/reused aliases | `abc123@` or `general@` | `amazon-shopping@` (unique per service) |
 | Not testing replies | Assuming replies work | Send a test before important use |
-| No alias log | Not tracking alias ‚Üí account mapping | Use a password manager to record each alias |
+| No alias log | Not tracking alias → account mapping | Use a password manager to record each alias |
 | No backup plan | Switching all accounts immediately | Keep original active; export aliases first |
 | Banking/2FA first | Migrating critical accounts early | Start low-risk, then banking/2FA last |
 
@@ -467,7 +467,7 @@ Yes. Proton Pass premium features are included with SimpleLogin Premium, and the
 - [r/SimpleLogin](https://www.reddit.com/r/SimpleLogin)
 - [r/addy_io](https://www.reddit.com/r/addy_io/)
 
-[(‚Üë Back to top)](#email-aliasing-comparison)
+[(↑ Back to top)](#email-aliasing-comparison)
 
 ---
 
