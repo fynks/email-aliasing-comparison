@@ -7,4 +7,10 @@
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
+    <url>
+        <loc>https://email-aliasing-comparison.pages.dev/community-submissions</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
 </urlset>
