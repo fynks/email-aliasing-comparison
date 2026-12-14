@@ -14,7 +14,7 @@
 
 **Compare 13+ email alias services by features, pricing, and privacy**
 
-[Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
+[Quick Start](#provider-selector) • [Comparisons](#quick-reference-table) • [Privacy & Security](#privacy-and-security-analysis) • [Community Submissions](community-submissions.md) • [Best Practices](#best-practices) • [FAQ](#frequently-asked-questions)
 
 </div>
 
@@ -466,7 +466,7 @@ Yes. Proton Pass premium features are included with SimpleLogin Premium, and the
 
 ## Contributing
 
-Found outdated information or want to add a provider? See [CONTRIBUTING.md](CONTRIBUTING.md). Include source links and a verification date.
+Found outdated information or want to add a provider? See [CONTRIBUTING.md](CONTRIBUTING.md). Include source links and a verification date. New providers are published on the [Community Submissions](community-submissions.md) page first and move into the main comparison only after review.
 
 ## License
 
@@ -475,7 +475,7 @@ Found outdated information or want to add a provider? See [CONTRIBUTING.md](CONT
 ---
 
 ### Disclaimer
-Always verify current pricing, limits and policies on official provider sites. The authors are not affiliated with any provider.
+Always verify current pricing, limits and policies on official provider sites. The authors are not affiliated with any provider. Listing in the comparison or the community submissions directory is not an endorsement; recommendations are editorial decisions.
 
 <br>
 <div align="center">

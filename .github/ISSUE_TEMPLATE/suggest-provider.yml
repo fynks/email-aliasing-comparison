@@ -1,0 +1,107 @@
+name: Suggest a provider
+description: Suggest an email aliasing service for listing in the community submissions directory
+title: "Suggest provider: "
+labels: ["new-provider", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submissions are published on the community submissions page first. They are not added to the main comparison tables or the recommendations until a maintainer reviews them against the inclusion criteria in [CONTRIBUTING.md](https://github.com/fynks/email-aliasing-comparison/blob/main/CONTRIBUTING.md).
+
+  - type: input
+    id: provider-name
+    attributes:
+      label: Provider name
+      placeholder: Example: ExampleMail
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      description: Direct link to the official site, no tracking parameters.
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: input
+    id: service-type
+    attributes:
+      label: Service type
+      description: Forwarding, receive-only, mailbox, browser-integrated or other.
+      placeholder: Forwarding
+    validations:
+      required: true
+
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Submitter disclosure
+      description: Your relationship to the provider. Affiliation is transparency, not a disqualification.
+      options:
+        - I am not affiliated with this provider
+        - I am affiliated with this provider
+        - I am the founder or operator of this provider
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: What the service does, in neutral factual terms. Include both strengths and limitations.
+      placeholder: Receive-only alias service with an encrypted mailbox.
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources
+      description: Direct links to the pricing page, privacy policy, terms of service and security documentation. One link per line.
+      placeholder: |
+        https://example.com/pricing
+        https://example.com/privacy
+        https://example.com/terms
+    validations:
+      required: true
+
+  - type: textarea
+    id: key-facts
+    attributes:
+      label: Key facts
+      description: Free plan limits, paid plan prices, alias limits, reply support, custom domains, jurisdiction, data retention.
+    validations:
+      required: true
+
+  - type: textarea
+    id: unverified
+    attributes:
+      label: What could not be verified
+      description: Leave empty if everything above comes from official sources you have checked. Mark unknown items as Not disclosed.
+
+  - type: checkboxes
+    id: evidence
+    attributes:
+      label: Evidence checklist
+      description: Confirm which official documents exist for this provider.
+      options:
+        - label: Official pricing page
+          required: true
+        - label: Privacy policy
+          required: true
+        - label: Terms of service
+          required: true
+        - label: Jurisdiction or operator information
+          required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: The information above comes from official sources and I have listed them.
+          required: true
+        - label: I understand that being listed is not an endorsement and that recommendations are separate editorial decisions.
+          required: true

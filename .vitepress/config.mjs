@@ -6,7 +6,7 @@ export default defineConfig({
   lang: 'en-US',
   title: 'Email Aliasing Comparison',
   titleTemplate: ':title | Privacy Guide',
-  description: 'Compare 12+ email alias services by features, pricing, privacy and security.',
+  description: 'Compare 13+ email alias services by features, pricing, privacy and security.',
   cleanUrls: true,
   lastUpdated: true,
   rewrites: {
@@ -130,6 +130,7 @@ export default defineConfig({
       {
         text: 'Resources',
         items: [
+          { text: 'Community Submissions', link: '/community-submissions' },
           { text: 'Best Practices', link: '/#best-practices' },
           { text: 'Common Mistakes', link: '/#common-mistakes-to-avoid' },
           { text: 'FAQ', link: '/#frequently-asked-questions' },
@@ -183,6 +184,7 @@ export default defineConfig({
             { text: 'Troubleshooting', link: '/#troubleshooting-guide' },
             { text: 'FAQ', link: '/#frequently-asked-questions' },
             { text: 'Additional Resources', link: '/#additional-resources' },
+            { text: 'Community Submissions', link: '/community-submissions' },
             { text: 'Contributing', link: '/#contributing' }
           ]
         }
